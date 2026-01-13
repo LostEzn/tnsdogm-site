@@ -1,3 +1,68 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "sneaker-1",
+      "name": "Nike Air Jordan 1",
+      "price": "R$ 1.199,99",
+      "description": "Um tênis de cano alto branco e vermelho.",
+      "imageUrl": "https://images.unsplash.com/photo-1752749995091-6e2b9311edc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoaWdoLXRvcCUyMHNuZWFrZXJ8ZW58MHx8fHwxNzY4MjIzNDk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "high-top sneaker"
+    },
+    {
+      "id": "sneaker-2",
+      "name": "Adidas Yeezy Boost 350",
+      "price": "R$ 1.399,99",
+      "description": "Um tênis de malha cinza com sola translúcida.",
+      "imageUrl": "https://images.unsplash.com/photo-1638584098806-848521c50a34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8a25pdCUyMHNuZWFrZXJ8ZW58MHx8fHwxNzY4MjgwNDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "knit sneaker"
+    },
+    {
+      "id": "sneaker-3",
+      "name": "New Balance 550",
+      "price": "R$ 899,99",
+      "description": "Um tênis de basquete retrô branco com detalhes em verde.",
+      "imageUrl": "https://images.unsplash.com/photo-1763663809974-9d4e8c23ee95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXRybyUyMGJhc2tldGJhbGx8ZW58MHx8fHwxNzY4MjgwNDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retro basketball"
+    },
+    {
+      "id": "sneaker-4",
+      "name": "Converse Chuck 70",
+      "price": "R$ 499,99",
+      "description": "Um tênis clássico de lona preta e cano alto.",
+      "imageUrl": "https://images.unsplash.com/photo-1726279244026-f716ae643cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYW52YXMlMjBzbmVha2VyfGVufDB8fHx8MTc2ODI4MDQ0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "canvas sneaker"
+    },
+    {
+      "id": "sneaker-5",
+      "name": "Vans Old Skool",
+      "price": "R$ 449,99",
+      "description": "Um tênis de skate preto com a listra lateral branca.",
+      "imageUrl": "https://images.unsplash.com/photo-1739158763568-95613558f36c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2thdGUlMjBzaG9lfGVufDB8fHx8MTc2ODE5NTQ0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skate shoe"
+    },
+    {
+      "id": "sneaker-6",
+      "name": "Puma Suede Classic",
+      "price": "R$ 599,99",
+      "description": "Um tênis de camurça azul com a faixa branca.",
+      "imageUrl": "https://images.unsplash.com/photo-1704677982921-ab6dcb8eda2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdWVkZSUyMHNuZWFrZXJ8ZW58MHx8fHwxNzY4MjgwNDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suede sneaker"
+    },
+    {
+      "id": "sneaker-7",
+      "name": "Reebok Club C 85",
+      "price": "R$ 649,99",
+      "description": "Um tênis de couro branco com estilo vintage.",
+      "imageUrl": "https://images.unsplash.com/photo-1700223030661-864a17f93d1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aW50YWdlJTIwbGVhdGhlcnxlbnwwfHx8fDE3NjgyODA0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage leather"
+    },
+    {
+      "id": "sneaker-8",
+      "name": "Asics Gel-Lyte III",
+      "price": "R$ 799,99",
+      "description": "Um tênis de corrida com língua dividida e combinação de cores vibrantes.",
+      "imageUrl": "https://images.unsplash.com/photo-1740681271618-e56af81701e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb2xvcmZ1bCUyMHJ1bm5lcnxlbnwwfHx8fDE3NjgyODA0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful runner"
+    }
+  ]
 }
